@@ -37,7 +37,7 @@ class Date extends AbstractConstraint
 {
     private string $message = 'This value is not a valid date.';
 
-    public function __construct(string $message = null)
+    public function __construct(?string $message = null)
     {
         $this->message = $message ?? $this->message;
     }

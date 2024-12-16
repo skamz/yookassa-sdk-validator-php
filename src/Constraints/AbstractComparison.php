@@ -30,7 +30,7 @@ abstract class AbstractComparison extends AbstractConstraint
 {
     protected mixed $value;
 
-    public function __construct(mixed $value, string $message = null)
+    public function __construct(mixed $value, ?string $message = null)
     {
         $this->message = $message ?? $this->message;
         $this->value = $value;

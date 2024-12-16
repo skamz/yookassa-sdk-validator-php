@@ -44,13 +44,13 @@ class Length extends AbstractConstraint
     public string $charset = 'UTF-8';
 
     public function __construct(
-        int $exactly = null,
-        int $min = null,
-        int $max = null,
-        string $charset = null,
-        string $exactMessage = null,
-        string $minMessage = null,
-        string $maxMessage = null,
+        ?int $exactly = null,
+        ?int $min = null,
+        ?int $max = null,
+        ?string $charset = null,
+        ?string $exactMessage = null,
+        ?string $minMessage = null,
+        ?string $maxMessage = null,
     )
     {
         if (null !== $exactly && null === $min && null === $max) {

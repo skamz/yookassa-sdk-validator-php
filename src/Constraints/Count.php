@@ -42,8 +42,8 @@ class Count extends AbstractConstraint
     private ?int $max;
 
     public function __construct(
-        int $min = null,
-        int $max = null,
+        ?int $min = null,
+        ?int $max = null,
     )
     {
         $this->min = $min;

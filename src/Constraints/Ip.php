@@ -77,7 +77,7 @@ class Ip extends AbstractConstraint
     private string $version = self::V4;
     private string $message = 'This is not a valid IP address.';
 
-    public function __construct(string $version = null, string $message = null)
+    public function __construct(?string $version = null, ?string $message = null)
     {
         $this->version = $version ?? $this->version;
         $this->message = $message ?? $this->message;
