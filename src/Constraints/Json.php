@@ -37,7 +37,7 @@ class Json extends AbstractConstraint
 {
     private string $message = 'This value should be valid JSON.';
 
-    public function __construct(string $message = null)
+    public function __construct(?string $message = null)
     {
         $this->message = $message ?? $this->message;
     }

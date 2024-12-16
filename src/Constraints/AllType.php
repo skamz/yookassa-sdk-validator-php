@@ -37,7 +37,7 @@ class AllType extends AbstractConstraint
 {
     private string $type;
 
-    public function __construct(string $type, string $message = null)
+    public function __construct(string $type, ?string $message = null)
     {
         $this->type = $type;
     }

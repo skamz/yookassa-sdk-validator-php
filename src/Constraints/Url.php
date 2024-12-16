@@ -40,9 +40,9 @@ class Url extends AbstractConstraint
     private bool $relativeProtocol = false;
 
     public function __construct(
-        string $message = null,
-        array $protocols = null,
-        bool $relativeProtocol = null
+        ?string $message = null,
+        ?array $protocols = null,
+        ?bool $relativeProtocol = null
     ) {
         $this->message = $message ?? $this->message;
         $this->protocols = $protocols ?? $this->protocols;

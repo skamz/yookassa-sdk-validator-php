@@ -38,7 +38,7 @@ class Regex extends AbstractConstraint
     private string $message = 'This value is not valid.';
     private string $pattern;
 
-    public function __construct(string $pattern, string $message = null)
+    public function __construct(string $pattern, ?string $message = null)
     {
         $this->message = $message ?? $this->message;
         $this->pattern = $pattern;

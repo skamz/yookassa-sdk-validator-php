@@ -38,7 +38,7 @@ class DateTime extends AbstractConstraint
     private string $message = 'This value is not a valid datetime.';
     private string $format = 'Y-m-d H:i:s';
 
-    public function __construct(string $format = null, string $message = null)
+    public function __construct(?string $format = null, ?string $message = null)
     {
         $this->message = $message ?? $this->message;
         $this->format = $format ?? $this->format;

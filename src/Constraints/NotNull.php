@@ -37,7 +37,7 @@ class NotNull extends AbstractConstraint
 {
     private string $message = 'This value should not be null.';
 
-    public function __construct(string $message = null)
+    public function __construct(?string $message = null)
     {
         $this->message = $message ?? $this->message;
     }

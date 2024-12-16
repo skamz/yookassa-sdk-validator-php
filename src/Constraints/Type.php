@@ -38,7 +38,7 @@ class Type extends AbstractConstraint
     private string $message = 'This value should be of type {{ type }}.';
     private string|array $type;
 
-    public function __construct(string|array|null $type, string $message = null)
+    public function __construct(string|array|null $type, ?string $message = null)
     {
         $this->message = $message ?? $this->message;
         $this->type = $type;

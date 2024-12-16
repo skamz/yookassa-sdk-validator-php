@@ -41,7 +41,7 @@ abstract class ConstraintValidator
         $this->propertyName = $propertyName;
     }
 
-    protected function generateMessage(string $message, string $extraMessage = null): string
+    protected function generateMessage(string $message, ?string $extraMessage = null): string
     {
         $message = str_replace(['{{ class }}', '{{ value }}'], [$this->className, $this->propertyName], $message);
         $message .= $extraMessage ? ('. ' . $extraMessage) : '';

@@ -43,12 +43,12 @@ class Choice extends AbstractConstraint
     private bool $match = true;
 
     public function __construct(
-        array $choices = null,
-        callable|string $callback = null,
-        bool $multiple = null,
-        string $message = null,
-        string $multipleMessage = null,
-        bool $match = null,
+        ?array $choices = null,
+        callable|string|null $callback = null,
+        ?bool $multiple = null,
+        ?string $message = null,
+        ?string $multipleMessage = null,
+        ?bool $match = null,
     ) {
         $this->choices = $choices;
         $this->callback = $callback ?? $this->callback;

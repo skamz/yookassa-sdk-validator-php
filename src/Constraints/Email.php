@@ -48,7 +48,7 @@ class Email extends AbstractConstraint
     private string $message = 'This value is not a valid Email.';
     private string $mode = self::VALIDATION_MODE_LOOSE;
 
-    public function __construct(string $mode = null, string $message = null)
+    public function __construct(?string $mode = null, ?string $message = null)
     {
         $this->mode = $mode ?? $this->mode;
         $this->message = $message ?? $this->message;
